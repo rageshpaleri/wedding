@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shivan &amp; Parvathi | Wedding Invitation | 1 February 2027</title>
+<meta name="description" content="You are invited to the wedding of Shivan and Parvathi on 1 February 2027 at Guruvayur Temple, Kerala.">
+<meta property="og:title" content="Shivan &amp; Parvathi are getting married">
+<meta property="og:description" content="1 February 2027 · Guruvayur Temple, Kerala">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gilda+Display&family=Mulish:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --plum: #FFF0F5;        /* page background: blush pink */
+    --plum-soft: #FFE1EC;   /* alternate sections: light pink */
+    --petal: #F48FB1;
+    --marigold: #C2185B;    /* accent: rose */
+    --gold: #F2A0BE;        /* borders: soft pink */
+    --ivory: #5E1A3A;       /* main text: deep rose */
+    --ivory-dim: #9A4A70;   /* secondary text */
+    --display: "Gilda Display", Georgia, "Times New Roman", serif;
+    --body: "Mulish", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: linear-gradient(180deg, #FFF0F5 0%, #FFE6EF 100%);
+    color: var(--ivory);
+    font-family: var(--body);
+    font-size: 1.0625rem;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+  :focus-visible { outline: 3px solid var(--marigold); outline-offset: 3px; }
+
+  /* ---------- HERO VIDEO ---------- */
+  .hero {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    height: 100svh;
+    min-height: 480px;
+    background: #000;
+    overflow: hidden;
+  }
+  .hero video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .hero::after {            /* soft fade into the page below */
+    content: "";
+    position: absolute;
+    left: 0; right: 0; bottom: 0;
+    height: 28%;
+    background: linear-gradient(to bottom, rgba(255,240,245,0), #FFF0F5);
+    pointer-events: none;
+  }
+  .sound-btn {
+    position: absolute;
+    top: max(16px, env(safe-area-inset-top));
+    right: 16px;
+    z-index: 3;
+    border: 1px solid rgba(255,255,255,.85);
+    background: rgba(194,24,91,.55);
+    color: #fff;
+    font: 600 .9rem var(--body);
+    padding: .55rem 1rem;
+    border-radius: 999px;
+    cursor: pointer;
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+  }
+  .sound-btn:hover { background: rgba(194,24,91,.85); }
+  .scroll-cue {
+    position: absolute;
+    left: 50%;
+    bottom: max(22px, env(safe-area-inset-bottom));
+    transform: translateX(-50%);
+    z-index: 3;
+    width: 26px; height: 44px;
+    border: 2px solid #fff;
+    border-radius: 14px;
+    text-decoration: none;
+  }
+  .scroll-cue::before {
+    content: "";
+    position: absolute;
+    left: 50%; top: 8px;
+    width: 4px; height: 8px;
+    margin-left: -2px;
+    border-radius: 2px;
+    background: #fff;
+    animation: cue 1.8s ease-in-out infinite;
+  }
+  @keyframes cue { 0% { opacity: 0; transform: translateY(0); } 40% { opacity: 1; } 100% { opacity: 0; transform: translateY(14px); } }
+
+  /* ---------- LAYOUT ---------- */
+  section { padding: 5rem 1.5rem; }
+  .wrap { max-width: 640px; margin: 0 auto; text-align: center; }
+  h1, h2, h3 { font-family: var(--display); font-weight: 400; line-height: 1.15; }
+
+  /* ---------- NAMES ---------- */
+  .names { padding-top: 3rem; }
+  .names .blessing { color: var(--ivory-dim); font-size: .95rem; margin-bottom: 1.5rem; }
+  .names h1 {
+    font-size: clamp(3rem, 13vw, 5.5rem);
+    color: var(--marigold);
+  }
+  .names .weds {
+    font-family: var(--display);
+    font-size: 1.4rem;
+    color: var(--ivory-dim);
+    margin: .25rem 0;
+  }
+  .names .date {
+    margin-top: 1.75rem;
+    font-size: 1.15rem;
+    font-weight: 700;
+  }
+  .names .place { color: var(--ivory-dim); }
+
+  /* ---------- INVITATION TEXT ---------- */
+  .invite { background: var(--plum-soft); }
+  .invite p { margin-bottom: 1.25rem; }
+  .invite .families { display: grid; gap: 2rem; margin-top: 2.5rem; }
+  .invite h3 { font-size: 1.5rem; color: var(--marigold); margin-bottom: .35rem; }
+  .invite .families p { margin: 0; color: var(--ivory-dim); }
+  @media (min-width: 640px) { .invite .families { grid-template-columns: 1fr 1fr; } }
+
+  /* ---------- COUNTDOWN ---------- */
+  .count h2 { font-size: 2rem; margin-bottom: 2rem; }
+  .clock { display: grid; grid-template-columns: repeat(4, 1fr); gap: .75rem; }
+  .clock div {
+    background: rgba(255,255,255,.7);
+    border: 1px solid var(--gold);
+    border-radius: 12px;
+    padding: 1rem .25rem;
+  }
+  .clock strong {
+    display: block;
+    font-family: var(--display);
+    font-weight: 400;
+    font-size: clamp(1.8rem, 9vw, 2.8rem);
+    line-height: 1.1;
+    color: var(--marigold);
+    font-variant-numeric: tabular-nums;
+  }
+  .clock span { font-size: .85rem; color: var(--ivory-dim); }
+  .count .done { display: none; font-family: var(--display); font-size: 1.8rem; color: var(--marigold); }
+
+  /* ---------- EVENTS ---------- */
+  .events { background: var(--plum-soft); }
+  .events h2 { font-size: 2rem; margin-bottom: 2.5rem; }
+  .event { padding: 2rem 0; border-top: 1px solid rgba(242,160,190,.9); }
+  .event:first-of-type { border-top: 0; padding-top: 0; }
+  .event h3 { font-size: 1.7rem; color: var(--marigold); }
+  .event .when { font-weight: 700; margin-top: .25rem; }
+  .event .where { color: var(--ivory-dim); margin-bottom: 1.25rem; }
+  .btn {
+    display: inline-block;
+    background: var(--marigold);
+    color: #fff;
+    box-shadow: 0 6px 18px rgba(194,24,91,.3);
+    font: 700 1rem var(--body);
+    padding: .8rem 1.6rem;
+    border-radius: 999px;
+    text-decoration: none;
+    border: 0;
+    cursor: pointer;
+  }
+  .btn:hover { background: #D81B6A; }
+
+  /* ---------- PHOTO SECTIONS ---------- */
+  .block h2 { font-size: 2rem; margin-bottom: .75rem; }
+  .block .lead { color: var(--ivory-dim); margin-bottom: 2rem; }
+  .alt { background: var(--plum-soft); }
+  .media { display: grid; gap: 1rem; margin: 1.5rem 0; }
+  .media.two { grid-template-columns: 1fr 1fr; }
+  .media figure { border-radius: 14px; overflow: hidden; border: 1px solid rgba(242,160,190,.9); background: #fff; box-shadow: 0 10px 30px rgba(194,24,91,.12); }
+  .media img, .media video { display: block; width: 100%; height: auto; }
+  .media.two img { aspect-ratio: 4 / 5; object-fit: cover; }
+  .media.one img { max-height: 520px; object-fit: cover; }
+  .map { width: 100%; height: 280px; border: 0; border-radius: 14px; margin: 1rem 0 1.25rem; }
+  .info { text-align: left; background: rgba(255,255,255,.65); border-radius: 12px; padding: 1.1rem 1.25rem; margin-bottom: 1.25rem; }
+  .info p { margin: 0 0 .4rem; }
+  .info p:last-child { margin: 0; }
+
+  /* ---------- FLOATING HEARTS AND BUBBLES ---------- */
+  #floaty {
+    position: fixed;
+    inset: 0;
+    z-index: 5;
+    pointer-events: none;
+    overflow: hidden;
+  }
+  #floaty i {
+    position: absolute;
+    bottom: 0;
+    display: block;
+    opacity: 0;
+    animation: rise linear infinite;
+    will-change: transform, opacity;
+  }
+  #floaty .heart svg { width: 100%; height: 100%; display: block; }
+  #floaty .bubble {
+    border-radius: 50%;
+    background: radial-gradient(circle at 30% 30%, rgba(255,255,255,.95), rgba(255,182,201,.35) 60%, rgba(244,143,177,.25));
+    border: 1px solid rgba(244,143,177,.7);
+  }
+  @keyframes rise {
+    0%   { transform: translate3d(0, 0, 0) scale(.8); opacity: 0; }
+    10%  { opacity: .85; }
+    25%  { transform: translate3d(var(--sway), -28vh, 0) scale(.95); }
+    50%  { transform: translate3d(0, -58vh, 0) scale(1); }
+    75%  { transform: translate3d(calc(var(--sway) * -1), -88vh, 0) scale(1.05); }
+    90%  { opacity: .7; }
+    100% { transform: translate3d(0, -118vh, 0) scale(1.1); opacity: 0; }
+  }
+  @media (prefers-reduced-motion: reduce) { #floaty { display: none; } }
+
+  .divider { display: flex; align-items: center; justify-content: center; gap: .9rem; margin: 1.75rem auto 0; max-width: 320px; }
+  .divider::before, .divider::after { content: ""; flex: 1; height: 1px; background: linear-gradient(to right, transparent, var(--gold)); }
+  .divider::after { transform: scaleX(-1); }
+  .divider svg { width: 34px; height: 34px; flex: none; }
+
+  /* ---------- SCROLL ANIMATION ---------- */
+  html, body { overflow-x: clip; }
+  .js .reveal {
+    opacity: 0;
+    transition: opacity 1s ease, transform 1s cubic-bezier(.2,.7,.2,1);
+    will-change: opacity, transform;
+  }
+  .js .reveal.from-left  { transform: translateX(-90px); }
+  .js .reveal.from-right { transform: translateX(90px); }
+  .js .reveal.from-up    { transform: translateY(45px); }
+  .js .reveal.in { opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce) {
+    .js .reveal, .js .reveal.from-left, .js .reveal.from-right, .js .reveal.from-up {
+      opacity: 1; transform: none; transition: none;
+    }
+  }
+
+  /* ---------- RSVP ---------- */
+  .rsvp h2 { font-size: 2rem; margin-bottom: .75rem; }
+  .rsvp > .wrap > p { color: var(--ivory-dim); margin-bottom: 2rem; }
+  form { text-align: left; display: grid; gap: 1.1rem; }
+  label { display: grid; gap: .35rem; font-weight: 600; font-size: .95rem; }
+  input, select {
+    font: inherit;
+    padding: .8rem 1rem;
+    border-radius: 10px;
+    border: 1px solid var(--gold);
+    background: #fff;
+    color: var(--ivory);
+    width: 100%;
+  }
+  select option { color: #000; }
+  form .btn { justify-self: center; margin-top: .5rem; }
+
+  footer { padding: 3rem 1.5rem calc(3rem + env(safe-area-inset-bottom)); text-align: center; color: var(--ivory-dim); font-size: .95rem; }
+  footer b { font-family: var(--display); font-weight: 400; font-size: 1.4rem; color: var(--marigold); display: block; margin-bottom: .25rem; }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .scroll-cue::before { animation: none; opacity: 1; }
+  }
+</style>
+<script>document.documentElement.className += ' js';</script>
+</head>
+<body>
+
+<div id="floaty" aria-hidden="true"></div>
+
+<!-- ================= HERO: VIDEO FIRST ================= -->
+<header class="hero">
+  <!--
+    IMPORTANT: the video file must be in the SAME folder as index.html
+    and the file name below must match exactly.
+  -->
+  <video id="heroVideo" autoplay muted loop playsinline preload="auto"
+         aria-label="Wedding invitation intro video">
+    <source src="117548514_1796913765184508.mp4" type="video/mp4">
+  </video>
+  <button class="sound-btn" id="soundBtn" type="button" aria-pressed="false">Sound on</button>
+  <a class="scroll-cue" href="#names" aria-label="Scroll down to the invitation"></a>
+</header>
+
+<!-- ================= NAMES ================= -->
+<section class="names" id="names">
+  <div class="wrap">
+    <p class="blessing">With the blessings of the Almighty</p>
+    <h1>Shivan</h1>
+    <p class="weds">weds</p>
+    <h1>Parvathi</h1>
+    <div class="divider"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 28C6 20.5 3 15 3 10.8 3 7.4 5.6 5 8.7 5c2.8 0 5.2 1.7 7.3 4.6C18.1 6.7 20.5 5 23.3 5 26.4 5 29 7.4 29 10.8 29 15 26 20.5 16 28z" fill="#E91E63"/></svg></div>
+    <p class="date">Monday, 1 February 2027</p>
+    <p class="place">Guruvayur Temple, Kerala</p>
+  </div>
+</section>
+
+<!-- ================= INVITATION TEXT ================= -->
+<section class="invite">
+  <div class="wrap">
+    <p>Together with our families, we joyfully invite you to the wedding of our children. Your presence and blessings will make the day complete.</p>
+    <div class="families">
+      <div>
+        <h3>Groom</h3>
+        <p><strong>Shivan</strong><br>Son of Brahmadathan &amp; Sarojini</p>
+      </div>
+      <div>
+        <h3>Bride</h3>
+        <p><strong>Parvathi</strong><br>Daughter of Prakashan &amp; C. Susheela</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= COUNTDOWN ================= -->
+<section class="count">
+  <div class="wrap">
+    <h2>Counting down to the muhurtham</h2>
+    <div class="clock" id="clock" role="timer" aria-live="off">
+      <div><strong id="d">0</strong><span>Days</span></div>
+      <div><strong id="h">0</strong><span>Hours</span></div>
+      <div><strong id="m">0</strong><span>Minutes</span></div>
+      <div><strong id="s">0</strong><span>Seconds</span></div>
+    </div>
+    <p class="done" id="done">Today is the day!</p>
+  </div>
+</section>
+
+<!-- ================= EVENTS ================= -->
+<section class="events">
+  <div class="wrap">
+    <h2>Where and when</h2>
+
+    <div class="event">
+      <h3>Wedding</h3>
+      <p class="when">1 February 2027, muhurtham between 11:00 AM and 12:00 noon</p>
+      <p class="where">Guruvayur Temple, Guruvayur, Kerala</p>
+      <a class="btn" target="_blank" rel="noopener"
+         href="https://www.google.com/maps/search/?api=1&query=Guruvayur+Temple+Kerala">Open in Google Maps</a>
+    </div>
+
+    <div class="event">
+      <h3>Reception and lunch</h3>
+      <p class="when">1 February 2027, from 1:00 PM</p>
+      <p class="where">Sreekrishna Auditorium, Guruvayur</p>
+      <a class="btn" target="_blank" rel="noopener"
+         href="https://www.google.com/maps/search/?api=1&query=Sreekrishna+Auditorium+Guruvayur">Open in Google Maps</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= VENUE: GURUVAYUR TEMPLE ================= -->
+<section class="block">
+  <div class="wrap">
+    <h2>The wedding venue</h2>
+    <p class="lead">Guruvayur Temple, Guruvayur, Kerala</p>
+    <div class="info">
+      <p><strong>Date:</strong> 1 February 2027</p>
+      <p><strong>Muhurtham:</strong> between 11:00 AM and 12:00 noon</p>
+      <p><strong>Venue:</strong> Guruvayur Temple, Kerala</p>
+    </div>
+    <div class="media one">
+      <figure><video controls playsinline preload="metadata" poster="photo1.jpg"><source src="video1.mp4" type="video/mp4"></video></figure>
+    </div>
+    <div class="media two">
+      <figure><img src="photo1.jpg" alt="Guruvayur Temple" loading="lazy"></figure>
+      <figure><img src="photo2.jpg" alt="Guruvayur Temple, wedding venue" loading="lazy"></figure>
+    </div>
+    <iframe class="map" title="Guruvayur Temple map" loading="lazy"
+      src="https://www.google.com/maps?q=Guruvayur+Temple+Kerala&output=embed"></iframe>
+    <a class="btn" target="_blank" rel="noopener"
+       href="https://www.google.com/maps/search/?api=1&query=Guruvayur+Temple+Kerala">Get directions</a>
+  </div>
+</section>
+
+<!-- ================= CAR PARKING ================= -->
+<section class="block alt">
+  <div class="wrap">
+    <h2>Car parking</h2>
+    <p class="lead">Parking details for guests coming by car</p>
+    <div class="info">
+      <!-- EDIT THESE LINES with the real parking details -->
+      <p>Parking is available near the venue. Please follow the volunteers' directions on the day.</p>
+    </div>
+    <div class="media one">
+      <figure><img src="photo3.jpg" alt="Car parking area" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ================= RECEPTION ================= -->
+<section class="block">
+  <div class="wrap">
+    <h2>Reception and lunch</h2>
+    <p class="lead">Sreekrishna Auditorium, Guruvayur</p>
+    <div class="info">
+      <p><strong>Date:</strong> 1 February 2027</p>
+      <p><strong>Time:</strong> from 1:00 PM, with lunch</p>
+      <p><strong>Venue:</strong> Sreekrishna Auditorium, Guruvayur</p>
+    </div>
+    <div class="media two">
+      <figure><img src="photo4.jpg" alt="Sreekrishna Auditorium" loading="lazy"></figure>
+      <figure><img src="photo5.jpg" alt="Reception hall" loading="lazy"></figure>
+    </div>
+    <iframe class="map" title="Sreekrishna Auditorium map" loading="lazy"
+      src="https://www.google.com/maps?q=Sreekrishna+Auditorium+Guruvayur&output=embed"></iframe>
+    <a class="btn" target="_blank" rel="noopener"
+       href="https://www.google.com/maps/search/?api=1&query=Sreekrishna+Auditorium+Guruvayur">Get directions</a>
+  </div>
+</section>
+
+<!-- ================= BRIDE AND GROOM ================= -->
+<section class="block alt">
+  <div class="wrap">
+    <h2>The couple</h2>
+    <div class="media two">
+      <figure><img src="photo6.jpg" alt="Parvathi, the bride" loading="lazy"></figure>
+      <figure><img src="photo7.jpg" alt="Shivan, the groom" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAMILY ================= -->
+<section class="block">
+  <div class="wrap">
+    <h2>Our families</h2>
+    <div class="media one">
+      <figure><img src="photo8.jpg" alt="Family photo" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ================= RSVP ================= -->
+<section class="rsvp">
+  <div class="wrap">
+    <h2>Will you join us?</h2>
+    <p>Let us know you are coming. Your reply opens in WhatsApp.</p>
+    <form id="rsvpForm">
+      <label>Your name
+        <input type="text" id="rName" required autocomplete="name">
+      </label>
+      <label>Will you attend?
+        <select id="rAttend" required>
+          <option value="">Choose one</option>
+          <option>Yes, we will be there</option>
+          <option>Sorry, we cannot make it</option>
+        </select>
+      </label>
+      <label>Number of guests
+        <input type="number" id="rGuests" min="1" max="20" value="1" required>
+      </label>
+      <button class="btn" type="submit">Send reply on WhatsApp</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <b>Shivan &amp; Parvathi</b>
+  1 February 2027 · Guruvayur
+</footer>
+
+<script>
+  /* ---- Floating hearts and bubbles ---- */
+  (function () {
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) { return; }
+    var box = document.getElementById('floaty');
+    var colors = ['#F48FB1', '#F06292', '#FF8FAB', '#FFB3C8', '#E91E63'];
+    var heart = function (c) {
+      return '<svg viewBox="0 0 32 32"><path d="M16 28C6 20.5 3 15 3 10.8 3 7.4 5.6 5 8.7 5c2.8 0 5.2 1.7 7.3 4.6C18.1 6.7 20.5 5 23.3 5 26.4 5 29 7.4 29 10.8 29 15 26 20.5 16 28z" fill="' + c + '"/></svg>';
+    };
+    var count = window.innerWidth < 600 ? 14 : 24;
+    for (var i = 0; i < count; i++) {
+      var el = document.createElement('i');
+      var size = 12 + Math.random() * 26;
+      var isHeart = i % 3 !== 0;
+      el.className = isHeart ? 'heart' : 'bubble';
+      el.style.width = size + 'px';
+      el.style.height = size + 'px';
+      el.style.left = (Math.random() * 96) + '%';
+      el.style.setProperty('--sway', (14 + Math.random() * 26) + 'px');
+      el.style.animationDuration = (11 + Math.random() * 12) + 's';
+      el.style.animationDelay = (-Math.random() * 20) + 's';
+      if (isHeart) { el.innerHTML = heart(colors[i % colors.length]); }
+      box.appendChild(el);
+    }
+  })();
+
+  /* ---- Scroll animation: fade + fly in, alternating left / right ---- */
+  (function () {
+    var side = 0;
+    function mark(el, dir, delay) {
+      el.classList.add('reveal', dir);
+      if (delay) { el.style.transitionDelay = delay + 's'; }
+    }
+    function alt() { side++; return side % 2 ? 'from-left' : 'from-right'; }
+
+    document.querySelectorAll('section .wrap').forEach(function (wrap) {
+      Array.prototype.forEach.call(wrap.children, function (child) {
+        if (child.classList.contains('families')) {
+          mark(child.children[0], 'from-left');
+          mark(child.children[1], 'from-right', .15);
+        } else if (child.classList.contains('clock')) {
+          Array.prototype.forEach.call(child.children, function (c, i) { mark(c, 'from-up', i * .12); });
+        } else if (child.classList.contains('media') && child.children.length === 2) {
+          mark(child.children[0], 'from-left');
+          mark(child.children[1], 'from-right', .15);
+        } else if (child.tagName === 'H1') {
+          mark(child, child.textContent.trim() === 'Shivan' ? 'from-left' : 'from-right');
+        } else {
+          mark(child, alt());
+        }
+      });
+    });
+
+    var items = document.querySelectorAll('.reveal');
+    if (!('IntersectionObserver' in window)) {
+      items.forEach(function (el) { el.classList.add('in'); });
+      return;
+    }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.15, rootMargin: '0px 0px -8% 0px' });
+    items.forEach(function (el) { io.observe(el); });
+  })();
+
+  /* ---- Hide any photo/video that is not in the folder yet ---- */
+  document.querySelectorAll('.media img').forEach(function (img) {
+    img.addEventListener('error', function () { img.closest('figure').style.display = 'none'; });
+  });
+  document.querySelectorAll('.media video').forEach(function (v) {
+    var src = v.querySelector('source');
+    src.addEventListener('error', function () { v.closest('figure').style.display = 'none'; });
+  });
+
+  /* ---- Video: play on load, sound toggle ---- */
+  (function () {
+    var v = document.getElementById('heroVideo');
+    var b = document.getElementById('soundBtn');
+    v.play().catch(function () {});
+    b.addEventListener('click', function () {
+      v.muted = !v.muted;
+      if (!v.muted) { v.play().catch(function () {}); }
+      b.textContent = v.muted ? 'Sound on' : 'Sound off';
+      b.setAttribute('aria-pressed', String(!v.muted));
+    });
+  })();
+
+  /* ---- Countdown to 1 Feb 2027, 11:00 AM IST ---- */
+  (function () {
+    var target = new Date('2027-02-01T11:00:00+05:30').getTime();
+    var els = { d: document.getElementById('d'), h: document.getElementById('h'),
+                m: document.getElementById('m'), s: document.getElementById('s') };
+    var clock = document.getElementById('clock');
+    var done = document.getElementById('done');
+    function tick() {
+      var diff = target - Date.now();
+      if (diff <= 0) {
+        clock.style.display = 'none';
+        done.style.display = 'block';
+        return;
+      }
+      els.d.textContent = Math.floor(diff / 86400000);
+      els.h.textContent = Math.floor(diff % 86400000 / 3600000);
+      els.m.textContent = Math.floor(diff % 3600000 / 60000);
+      els.s.textContent = Math.floor(diff % 60000 / 1000);
+    }
+    tick();
+    setInterval(tick, 1000);
+  })();
+
+  /* ---- RSVP via WhatsApp ----
+     Replace the number below with your WhatsApp number:
+     country code + number, digits only (India example: 919876543210) */
+  var WHATSAPP_NUMBER = '910000000000';
+
+  document.getElementById('rsvpForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var msg = 'Shivan & Parvathi wedding (1 Feb 2027)\n' +
+              'Name: ' + document.getElementById('rName').value + '\n' +
+              'Reply: ' + document.getElementById('rAttend').value + '\n' +
+              'Guests: ' + document.getElementById('rGuests').value;
+    window.open('https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(msg), '_blank');
+  });
+</script>
+</body>
+</html>
